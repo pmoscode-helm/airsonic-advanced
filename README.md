@@ -2,6 +2,10 @@
 ![Version: 0.3.1](https://img.shields.io/badge/Version-0.3.1-informational?style=flat-square)
 [![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/airsonic-advanced)](https://artifacthub.io/packages/search?repo=airsonic-advanced)
 
+> [!IMPORTANT]
+> This Repo ist not maintained anymore, because there is no activity on Airsonic-Advanced. 
+
+
 From https://github.com/airsonic-advanced/airsonic-advanced:
 > Airsonic-Advanced is a more modern implementation of the Airsonic fork with several key performance and feature enhancements. It adds and supersedes several features in Airsonic.
 
